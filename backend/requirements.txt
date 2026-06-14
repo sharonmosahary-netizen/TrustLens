@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-generativeai
+opencv-python
+ultralytics
+sqlite3
